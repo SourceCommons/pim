@@ -1,0 +1,114 @@
+{
+  "_read": "Structure of each note type. Single source: AGENTS.md, routines/filing.md, `check`, `normalize` and `guide` read it. A note = a title (# Title), one opening sentence, then the sections below, in this order. \"free\": sections of your choice. An unknown section in a strict type becomes a subsection (###) of the section before it.",
+  "version": 1,
+  "limits": {
+    "table_rows": 25
+  },
+  "types": {
+    "profile": {
+      "opening": "What this note covers about me, in one sentence (identity, background, values, health baseline…).",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: the stable facts this note is about (born, city, languages, occupation…). Never an ID number.", "form": "table"},
+        {"title": "In short", "default": true, "contains": "What matters most, in short sentences.", "aliases": ["Summary", "About me"]},
+        {"title": "Background", "contains": "Studies, jobs, places I lived, turning points.", "aliases": ["Story", "Path"]},
+        {"title": "Timeline", "contains": "A single Date | What table, in order; unknown parts are written ?.", "form": "table", "aliases": ["Dates"]}
+      ]
+    },
+    "person": {
+      "opening": "Who this person is to me, in one sentence: our link, what defines them.",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: relationship, city, occupation, how we met. No ID numbers, no passwords.", "form": "table"},
+        {"title": "Our story", "default": true, "contains": "How we met, what we shared, what matters to me about them.", "aliases": ["Story", "How we met"]},
+        {"title": "Good to know", "contains": "Birthday, tastes, gift ideas, things to remember when I see them.", "aliases": ["Reminders", "Tastes"]},
+        {"title": "Timeline", "contains": "A single Date | What table, in order.", "form": "table", "aliases": ["Dates"]}
+      ]
+    },
+    "organization": {
+      "opening": "What it is and what it is to me, in one sentence (\"My bank\", \"Employer from 2019 to 2023\", \"My GP's practice\").",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: kind, city, since, website, how to reach them. Never a customer number or password.", "form": "table"},
+        {"title": "What I do with them", "default": true, "contains": "Contracts, purchases, services, usage.", "aliases": ["Relationship", "Usage"]},
+        {"title": "People", "contains": "Who I know there, with links to their notes.", "aliases": ["Contacts"]},
+        {"title": "My opinion", "contains": "What I think of them, with its conditions.", "aliases": ["Review", "Opinion"]},
+        {"title": "Timeline", "contains": "A single Date | What table, in order.", "form": "table", "aliases": ["Dates"]}
+      ]
+    },
+    "place": {
+      "opening": "What this place is to me, in one sentence (\"City where I lived from 2015 to 2020\").",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: kind, city, country, period.", "form": "table"},
+        {"title": "My life here", "default": true, "contains": "What I lived there: homes, friends, habits, moments.", "aliases": ["Memories"]},
+        {"title": "Good addresses", "contains": "Places I like nearby, with links.", "aliases": ["Addresses", "Tips"]},
+        {"title": "Timeline", "contains": "A single Date | What table, in order.", "form": "table", "aliases": ["Dates"]}
+      ]
+    },
+    "experience": {
+      "opening": "What, when, where, with whom, in one sentence (a trip, an event, a period of life).",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: period, places, with whom, purpose.", "form": "table"},
+        {"title": "Steps", "contains": "A single table, one row per day or step, in order.", "form": "table", "aliases": ["Itinerary", "Schedule"]},
+        {"title": "Story", "default": true, "contains": "What happened and what struck me, in short sentences.", "aliases": ["Memories", "What happened"]},
+        {"title": "Looking back", "contains": "What I keep from it today.", "aliases": ["Lessons", "In hindsight"]}
+      ]
+    },
+    "job": {
+      "opening": "The role, for whom, since when, in one sentence (a job, a freelance activity, a volunteer role).",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: organization, title, period, contract type, place.", "form": "table"},
+        {"title": "What I do", "default": true, "contains": "Responsibilities, recurring tasks, what I am the go-to person for.", "aliases": ["Responsibilities", "Missions"]},
+        {"title": "People", "contains": "Colleagues, managers, clients, with links.", "aliases": ["Colleagues", "Team"]},
+        {"title": "Achievements", "contains": "What I delivered, learned, would put on a CV.", "aliases": ["Results", "Wins"]},
+        {"title": "Timeline", "contains": "A single Date | What table: start, changes, end.", "form": "table", "aliases": ["Dates"]}
+      ]
+    },
+    "project": {
+      "opening": "The goal and where it stands, in one sentence.",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: status, started, deadline, with whom, budget.", "form": "table"},
+        {"title": "Goal", "default": true, "contains": "What must be true at the end, and why it matters to me.", "aliases": ["Objectives", "Why"]},
+        {"title": "Next steps", "contains": "Numbered list of the next concrete actions.", "aliases": ["To do", "Actions"]},
+        {"title": "Decisions", "contains": "What I chose, when, and the options I rejected.", "aliases": ["Choices"]},
+        {"title": "Timeline", "contains": "A single Date | What table: milestones.", "form": "table", "aliases": ["Milestones"]}
+      ]
+    },
+    "health": {
+      "opening": "What this is (a condition, a treatment, a follow-up, a practitioner, vaccinations), in one sentence. Facts only: this memory is not a doctor.",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: since, practitioner (link), status, next check-up.", "form": "table"},
+        {"title": "What to know", "default": true, "contains": "Diagnosis as stated by a professional, symptoms, what helps, what to avoid.", "aliases": ["Summary", "Condition"]},
+        {"title": "Treatment", "contains": "Current treatments with dose and schedule as prescribed; past ones prefixed \"Before (date):\".", "aliases": ["Medication", "Care"]},
+        {"title": "Results", "contains": "Date | Test | Result table, as written on the report; link to the source note.", "form": "table", "aliases": ["Tests", "Measurements"]},
+        {"title": "Timeline", "contains": "A single Date | What table: appointments, events, changes.", "form": "table", "aliases": ["Appointments", "History"]}
+      ]
+    },
+    "finance": {
+      "opening": "What this is (an account, a contract, a subscription, an insurance, a loan, a tax topic), in one sentence. Never an account number, card number, IBAN or password.",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: provider (link), kind, since, amount and frequency, renewal or end date.", "form": "table"},
+        {"title": "What it covers", "default": true, "contains": "What it is for, its conditions, what to do in practice.", "aliases": ["Coverage", "Conditions", "Usage"]},
+        {"title": "Payments", "contains": "Date | Amount | What table, for the movements worth remembering.", "form": "table", "aliases": ["Movements", "History"]},
+        {"title": "To do", "contains": "Deadlines, renewals, claims, things to cancel; each with a full date.", "aliases": ["Deadlines", "Actions"]}
+      ]
+    },
+    "document": {
+      "opening": "What this paper is (invoice, receipt, warranty, certificate, administrative letter), from whom, in one sentence.",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: issuer (link), date, amount, due date, status (to pay, paid, filed), where the original is. Never a full account or ID number.", "form": "table"},
+        {"title": "Content", "default": true, "contains": "What the document says that matters, in short sentences.", "aliases": ["Summary", "What it says"]},
+        {"title": "To do", "contains": "What it requires from me and by when.", "aliases": ["Actions", "Deadline"]}
+      ]
+    },
+    "habit": {
+      "opening": "What I do, how often, in one sentence (a routine, a recurring chore, a practice).",
+      "sections": [
+        {"title": "Key facts", "contains": "Two-column table: frequency, when, where, since.", "form": "table"},
+        {"title": "How", "default": true, "contains": "Numbered steps or the way I do it.", "aliases": ["Steps", "Routine"]},
+        {"title": "Why", "contains": "What it brings me; what makes it hold or break.", "aliases": ["Reasons"]}
+      ]
+    },
+    "opinion":    {"free": true, "opening": "My position in one sentence, with its conditions."},
+    "preference": {"free": true, "opening": "What I like or not, in one sentence."},
+    "knowledge":  {"free": true, "opening": "The topic and what to remember about it, in one sentence."},
+    "source":     {"free": true, "opening": "What this document is, in one sentence."}
+  }
+}

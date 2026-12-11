@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+# Documents being filtered: never versioned
+.filtering/
+# Raw archives and exports: never versioned
+temp/
+.private/

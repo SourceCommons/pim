@@ -1,0 +1,41 @@
+{
+  "note_types": {
+    "profile":      {"prefix": "pro", "dir": "memory/profile",       "label": "Profile"},
+    "person":       {"prefix": "per", "dir": "memory/people",        "label": "People"},
+    "organization": {"prefix": "org", "dir": "memory/organizations", "label": "Organizations"},
+    "place":        {"prefix": "pla", "dir": "memory/places",        "label": "Places"},
+    "experience":   {"prefix": "exp", "dir": "memory/experiences",   "label": "Experiences"},
+    "job":          {"prefix": "job", "dir": "memory/jobs",          "label": "Work"},
+    "project":      {"prefix": "prj", "dir": "memory/projects",      "label": "Projects"},
+    "health":       {"prefix": "hlt", "dir": "memory/health",        "label": "Health", "confidentiality": "sensitive"},
+    "finance":      {"prefix": "fin", "dir": "memory/finances",      "label": "Money", "confidentiality": "sensitive"},
+    "document":     {"prefix": "doc", "dir": "memory/documents",     "label": "Documents and bills"},
+    "habit":        {"prefix": "hab", "dir": "memory/habits",        "label": "Habits and routines"},
+    "knowledge":    {"prefix": "kno", "dir": "memory/knowledge",     "label": "Knowledge and notes"},
+    "opinion":      {"prefix": "opi", "dir": "memory/opinions",      "label": "Opinions"},
+    "preference":   {"prefix": "prf", "dir": "memory/preferences",   "label": "Preferences"},
+    "source":       {"prefix": "src", "dir": "sources",              "label": "Sources"}
+  },
+  "note_required": ["id", "type", "title", "created", "updated", "status", "provenance", "links", "confidentiality"],
+  "note_statuses": ["active", "draft", "to-verify", "superseded", "archived"],
+  "confidentiality_levels": ["shareable", "private", "sensitive"],
+  "default_confidentiality": "private",
+  "source_trust": ["unqualified", "proposed", "reliable", "unreliable"],
+  "source_trust_explicit": ["reliable", "unreliable"],
+  "input_statuses": ["pending", "processed"],
+  "processing_statuses": ["in-progress", "done"],
+  "question_states": ["ready", "asked", "answered", "skipped", "excluded"],
+  "question_levels": ["simple", "reflective"],
+  "question_themes": ["life", "people", "work", "health", "money", "home", "travel", "learning", "ideas", "preferences"],
+  "limits": {
+    "overview_chars": 6000,
+    "attachment_bytes": 2000000,
+    "question_words": [12, 30],
+    "question_simple_words": [4, 15],
+    "question_pattern": ["simple", "simple", "simple", "reflective"],
+    "question_reserve": 30,
+    "skip_cooldown_days": 30,
+    "review_months": 12,
+    "due_soon_days": 30
+  }
+}
