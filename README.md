@@ -1,4 +1,4 @@
-# PIM — Personal Intelligence Model
+# PIM (Personal Intelligence Model)
 
 **Your personal memory, written for AIs.** PIM is an empty, ready-to-use Git repository
 template that gives you a structured memory any AI agent can read, extend and maintain:
